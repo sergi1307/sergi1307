@@ -1,5 +1,18 @@
-- 👋 Hi, I’m @sergi1307
-- 👀 I’m interested in learn and work as a web programmer.
-- 🌱 I’m currently learning Python, JAVA, PHP, SQL...
-- 💼 I’m looking to collaborate on a stable company where I can stay or with interesting work groups with interesting projects.
-- 📫 sergimolinadaw@gmail.com
+# Hola, soy Sergi 👋
+
+Desarrollador web y multiplataforma en Sueca (Valencia). Soy el fundador de **Isaria Tech**, donde hago desarrollo a medida, automatizaciones y servicio técnico informático.
+
+## Qué hago
+- 🌐 Webs y aplicaciones full stack
+- ⚙️ Automatizaciones con n8n y Make
+- 🛠️ Montaje y reparación de equipos
+
+## Tecnologías
+JavaScript · React · PHP · Laravel · SQL · PostgreSQL · Docker · Git · n8n · Make
+
+## Proyectos
+Tienes mis proyectos destacados justo debajo, en los repositorios fijados.
+
+## Contacto
+📫 isaria.is.es@gmail.com 
+💼 [LinkedIn](https://www.linkedin.com/in/sergi-molina-6066822b1)
